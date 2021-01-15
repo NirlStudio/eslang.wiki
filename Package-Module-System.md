@@ -46,3 +46,9 @@ Generally, This directory should not be checked into code repository.
 
 ### index.es
 This is the default module of this package. A ES package can be referenced like a npm module. [TBD]But it's recommended that a module only exports its public entities through its default module.
+
+### package.json
+This file will be fully managed by the native package manager(s), e.g: npm or yarn.
+
+### node_modules
+This directory will be fully managed by the native package manager(s), e.g: npm or yarn.
