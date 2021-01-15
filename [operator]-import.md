@@ -1,4 +1,4 @@
-This operator is designed to import the exposed entities of a module, an ES package or a native npm package. So it intercepts its argument as a **module identifier**.
+This operator is designed to import the exposed entities of a module, an ES package or a native npm package. So it intercepts its argument as a **package identifier**.
 
 ```lisp espresso
 let pkg (import "package"); # import the default module of a package.
@@ -13,3 +13,5 @@ let pkg (import "/module"); # import a local module from current package root. T
 let pkg ( import "./module"); # import a local module from the same directory of the calling module.
 let pkg (import "../module"); # import a local module from the parent directory of the calling module.
 ```
+
+When importing a name, e.g: (import "./abc") without a "/" suffix, the runtime will look for "./abc.es" first, and try "/abc/index.es" after the first step fails.
