@@ -1,4 +1,4 @@
-```python espresso
+```lisp espresso
 (@ # all fields are optional.
   name: "a preferred short name of this package",
   version: "decade.year.build", # espresso versioning.
