@@ -1,1 +1,1 @@
-[Package/Module System](./Package/Module System)
+[Package/Module System](wiki/Package/Module System.md)
