@@ -1,1 +1,1 @@
-[Package/Module System](wiki/Package/Module System)
+[Package/Module System](https://github.com/NirlStudio/eslang/wiki/Package-Module-System)
