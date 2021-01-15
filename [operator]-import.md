@@ -1,4 +1,4 @@
-This operator is designed to import the exposed entities of a module, an ES package or a native npm package. So it intercept its argument as a **module identifier**.
+This operator is designed to import the exposed entities of a module, an ES package or a native npm package. So it intercepts its argument as a **module identifier**.
 
 ```lisp espresso
 let pkg (import "package"); # import the default module of a package.
