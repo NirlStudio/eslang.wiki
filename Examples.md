@@ -1,3 +1,3 @@
-[operator]**load**
-[operator]**import**
-[operator]**fetch**
+* [operator] **load**
+* [operator] **import**
+* [operator] **fetch**
