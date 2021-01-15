@@ -9,7 +9,8 @@ let pkg (import "$package"); # import a npm module .
 let pkg (import "$package/"); # import a npm module.
 let pkg (import "$package/module"); # import a particular sub-module in a npm module .
 
-let pkg (import "/module"); # import a local module from current package root. Therefore, it's forbidden to import a module on an absolute path.
+let pkg (import "/module"); # import a local module from current package root.
+let pkg (import "//module"); # import a local module from an absolute path.
 let pkg ( import "./module"); # import a local module from the same directory of the calling module.
 let pkg (import "../module"); # import a local module from the parent directory of the calling module.
 ```
