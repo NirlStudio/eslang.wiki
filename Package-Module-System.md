@@ -23,7 +23,7 @@ For an npm module, if it exports a function named as **$exports**, it will be in
 ## Package
 A package is a directory in the file system. It may contain **zero** or module(s) and other optional information.
 
-_note: Based on the design principle of [**No Error, Only Warning**](), an empty folder is a lawful es package which will trigger a._
+_note: Based on the design principle of [**No Error, Warning at worst**](), an empty folder is a lawful es package which will trigger a._
 
 ### @package.es
 A module contains the optional meta information of a package. It may contain:
