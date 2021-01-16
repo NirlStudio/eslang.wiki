@@ -21,4 +21,4 @@ Breaking the compatibility is either a defect in code or a defect in moral.
 # Tips for developers
 * look for what you need, ignore what you do not understand.
 * do what you can do anywhere and anytime.
-
+* Use convention over restriction. So it can be broken in a clean way, not an ugly way, when someone have to.
