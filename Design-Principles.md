@@ -7,7 +7,7 @@ In a complex system, an unexpected result may still be meaningful by someway.
 
 ## No execution error in running
 * An evaluation always produces a result, which may be null.
-* the calling of `(exit )` is the most close thing to an error in ES.
+* The calling of `(exit )` is the closest thing to an error in ES.
 
 
 # Always Backward Compatible.
