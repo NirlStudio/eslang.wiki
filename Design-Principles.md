@@ -1,3 +1,7 @@
+# Simpler is Better
+* Don't reinvent the wheel.
+* Don't try to solve the unsolvable part of a problem.
+
 # No Error, Warning at Worst
 * Why? To allow a monkey to write a piece of code.
 
